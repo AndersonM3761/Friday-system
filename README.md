@@ -159,9 +159,12 @@ The MCP server will pick it up on next start.
 - **Google Gemini 2.5 Flash** — LLM
 - **OpenAI TTS** (`nova` voice) — TTS
 - **[uv](https://github.com/astral-sh/uv)** — fast Python package manager
+- 
 
 ---
 
 ## License
 
 MIT
+## 👥 Credits & Acknowledgements
+This project was built with reference and inspiration from [Original Creator's Name](LINK_TO_HIS_GITHUB_PROFILE_OR_REPO). Massive thanks to them for the foundational help and guidance!

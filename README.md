@@ -1,6 +1,11 @@
 # F.R.I.D.A.Y. — Tony Stark Demo
 
+
+
+## 👥 Credits & Acknowledgements
+This project was built with reference and inspiration from [SAGAR TAMANG](https://github.com/SAGAR-TAMANG). Massive thanks to them for the foundational help and guidance!
 > *"Fully Responsive Intelligent Digital Assistant for You"*
+
 
 A Tony Stark-inspired AI assistant split into two cooperating pieces:
 
@@ -166,5 +171,4 @@ The MCP server will pick it up on next start.
 ## License
 
 MIT
-## 👥 Credits & Acknowledgements
-This project was built with reference and inspiration from [Original Creator's Name](LINK_TO_HIS_GITHUB_PROFILE_OR_REPO). Massive thanks to them for the foundational help and guidance!
+
